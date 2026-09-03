@@ -1,0 +1,38 @@
+name: firebase_storage_example
+description: Demonstrates how to use the firebase_storage plugin.
+
+
+environment:
+  sdk: '^3.12.0'
+  flutter: '>=3.44.0'
+
+dependencies:
+  firebase_core: 
+    git: https://github.com/kumsumit/firebase_core.git
+  firebase_storage: 
+    git: https://github.com/kumsumit/firebase_storage.git
+  flutter:
+    sdk: flutter
+  image_picker: 
+    git: https://github.com/kumsumit/image_picker.git
+  image_picker_for_web: 
+    git: https://github.com/kumsumit/image_picker_for_web.git
+  web: ^1.1.1
+
+dev_dependencies:
+  # The e2e suite reaches for MethodChannelFirebase, which firebase_core
+  # deliberately hides from its own re-export.
+  firebase_core_platform_interface: 
+    git: https://github.com/kumsumit/firebase_core_platform_interface.git
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  # `integration_test/report_test_results.dart` names each executed test via
+  # `package:test_api/hooks.dart`; `any` defers to the version flutter_test pins.
+  test_api: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/hello.txt
